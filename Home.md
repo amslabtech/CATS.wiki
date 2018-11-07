@@ -4,6 +4,7 @@
 #### モータ
 - TF-M30-24-3500-G15L/R
     - ギア比は45:1
+    - 最高速度は0.65m/s程度
 
 #### モータドライバ
 - TF-2MD3-R6
@@ -15,3 +16,7 @@
 - Logicool C920r * 3
 
 ## Software
+- 一時停止関連
+    - /pauseにstd_msgs::Emptyを送ると一時停止
+    - /pause/restartにstd_msgs::Emptyを送ると走行再開
+        - keyboard_interfaceのターミナルをアクティブにして,space+enter
