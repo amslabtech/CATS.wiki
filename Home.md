@@ -26,7 +26,7 @@
 - CPU:intel core i7-6700
 - GPU:nvidia GeForce 1050Ti
 - メモリ:
--ストレージ:m.2 SSD 1TB
+- ストレージ:m.2 SSD 1TB
 
 #### その他
 - ラズパイ2B
