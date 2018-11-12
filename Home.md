@@ -17,10 +17,24 @@
 - Logicool C920r * 3
     - USBハブに繋いではならない
 
-### その他
+#### 電源
+- 24V(max時28V程度)
+- 1.1kWh
+- 主電源を落としてから充電すること
+
+#### PC
+- CPU:intel core i7-6700
+- GPU:nvidia GeForce 1050Ti
+- メモリ:
+-ストレージ:m.2 SSD 1TB
+
+#### その他
 - ラズパイ2B
 
 ## Software
+- パス
+    - todo:lookuptable作り直す
+- ローカリ
 - 一時停止関連
     - /pauseにstd_msgs::Emptyを送ると一時停止
     - /pause/restartにstd_msgs::Emptyを送ると走行再開
